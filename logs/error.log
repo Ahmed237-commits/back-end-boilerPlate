@@ -1,0 +1,645 @@
+2026-07-21 22:46:01 [error] : Database Failed
+2026-08-02 15:57:55 [[31merror[39m] : There I An Error
+2026-08-02 15:59:49 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-47fd456a6d7sm24406146f8f.19 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:00:19 [[31merror[39m] : Error: Too small: expected string to have >=8 characters
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-02 16:00:30 [[31merror[39m] : Error: Email already exists
+    at Object.createUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\user\user.service.js:20:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:11:16)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-02 16:00:46 [[31merror[39m] : TypeError: Cannot read properties of undefined (reading 'accessTokenSecret')
+    at Object.generateAuthTokens (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\token\token.service.js:35:16)
+    at Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:13:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-02 16:02:18 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-49807b8d04fsm180041775e9.3 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:02:28 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-49807b5f0adsm133219475e9.4 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:02:44 [[31merror[39m] : TypeError: Cannot read properties of undefined (reading 'access')
+    at Object.generateAuthTokens (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\token\token.service.js:35:16)
+    at Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:13:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-02 16:22:22 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-47fd458bf7csm24318150f8f.32 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:22:46 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-47fd458adc9sm25443208f8f.27 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:23:13 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-4980869106csm180735515e9.9 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-02 16:23:15 [[31merror[39m] : Error: Email already exists
+    at Object.createUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\user\user.service.js:20:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:11:16)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-04 15:59:36 [[31merror[39m] : Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials ffacd0b85a97d-47fd41d1756sm41463529f8f.4 - gsmtp
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1784:34)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+    at TLSSocket.emit (node:events:507:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+2026-08-04 16:04:49 [[31merror[39m] : Error: Email already exists
+    at Object.createUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\user\user.service.js:20:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:11:16)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-04 16:05:48 [[31merror[39m] : Error: Too small: expected string to have >=8 characters
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-04 16:05:59 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:11)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:18:18
+2026-08-09 09:00:25 [[31merror[39m] : Error: Invalid input: expected string, received undefined, Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-09 09:00:40 [[31merror[39m] : Error: Invalid input: expected string, received undefined, Invalid input: expected string, received undefined, Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-09 09:01:29 [[31merror[39m] : Error: Invalid input: expected string, received undefined, Invalid input: expected string, received undefined, Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-09 09:03:15 [[31merror[39m] : Error: Invalid input: expected string, received undefined, Invalid input: expected string, received undefined, Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:24:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-09 09:04:47 [[31merror[39m] : TypeError: Cannot read properties of undefined (reading 'ACCESS')
+    at JwtStrategy.jwtVerify [as _verify] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\config\passport.js:13:37)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\strategy.js:123:34
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\jsonwebtoken\verify.js:261:12
+    at getSecret (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\jsonwebtoken\verify.js:101:10)
+    at module.exports [as JwtVerifier] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\verify_jwt.js:4:16)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\strategy.js:104:25
+    at JwtStrategy._secretOrKeyProvider (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\strategy.js:40:13)
+    at JwtStrategy.authenticate (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\strategy.js:99:10)
+    at attempt (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:378:16)
+2026-08-09 09:07:02 [[31merror[39m] : Error: Unknown authentication strategy "jwt"
+    at attempt (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:193:39)
+    at authenticate (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:379:7)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\auth.js:24:6
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-09 09:08:38 [[31merror[39m] : Error: Unknown authentication strategy "jwt"
+    at attempt (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:193:39)
+    at authenticate (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:379:7)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\auth.js:24:6
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-09 09:09:07 [[31merror[39m] : Error: Unknown authentication strategy "jwt"
+    at attempt (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:193:39)
+    at authenticate (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:379:7)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\auth.js:24:6
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-09 09:09:58 [[31merror[39m] : Error: Forbidden
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\authorize.js:24:9
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\auth.js:22:9
+    at strategy.success (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport\lib\middleware\authenticate.js:222:18)
+    at verified (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\passport-jwt\lib\strategy.js:115:41)
+    at JwtStrategy.jwtVerify [as _verify] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\config\passport.js:27:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-08-10 19:13:23 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:11)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:18:18
+2026-08-10 19:13:47 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:11)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:18:18
+2026-08-10 19:16:01 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:11)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:18:18
+2026-08-10 19:17:57 [[31merror[39m] : Error: Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:26:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-10 19:18:55 [[31merror[39m] : Error: Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:26:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-10 19:46:09 [[31merror[39m] : SyntaxError: Expected double-quoted property name in JSON at position 46 (line 3 column 1)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\types\json.js:91:21)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:507:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2026-08-10 19:46:13 [[31merror[39m] : SyntaxError: Expected double-quoted property name in JSON at position 46 (line 3 column 1)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\types\json.js:91:21)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:507:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2026-08-10 19:46:21 [[31merror[39m] : SyntaxError: Expected double-quoted property name in JSON at position 46 (line 3 column 1)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\types\json.js:91:21)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:507:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2026-08-10 19:50:39 [[31merror[39m] : TypeError: Cannot read properties of undefined (reading 'body')
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:10:18
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-13 14:44:21 [[31merror[39m] : TypeError: authService.forgotPassword is not a function
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:43:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+2026-08-13 14:45:43 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:45:43 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:48:27 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:48:27 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:48:31 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:48:31 [[31merror[39m] : Error: No recipients defined
+    at SMTPConnection._formatError (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:938:19)
+    at SMTPConnection._setEnvelope (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1204:34)
+    at SMTPConnection.send (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:744:14)
+    at sendMessage (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:233:28)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-transport\index.js:290:25
+    at SMTPConnection._actionAUTHComplete (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1798:9)
+    at SMTPConnection.<anonymous> (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:669:26)
+    at SMTPConnection._processResponse (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:1150:20)
+    at SMTPConnection._onData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:898:14)
+    at SMTPConnection._onSocketData (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\nodemailer\lib\smtp-connection\index.js:224:44)
+2026-08-13 14:49:05 [[31merror[39m] : ReferenceError: verifyUrl is not defined
+    at Object.forgotPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:171:45)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:43:3
+2026-08-13 14:57:08 [[31merror[39m] : Error: Invalid or expired reset token
+    at Object.resetPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:180:11)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:53:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-13 14:58:00 [[31merror[39m] : Error: Invalid or expired reset token
+    at Object.resetPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:180:11)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:53:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-13 15:02:50 [[31merror[39m] : Error: Invalid or expired reset token
+    at Object.resetPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:180:9)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:53:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-13 15:03:09 [[31merror[39m] : Error: Invalid or expired reset token
+    at Object.resetPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:180:9)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:53:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-13 15:04:43 [[31merror[39m] : Error: Invalid or expired reset token
+    at Object.resetPassword (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:184:9)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:53:21
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\utils\catchAsync.js:4:16
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:22:7
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+2026-08-13 15:09:20 [[31merror[39m] : TypeError: tokenService.generateVerifyEmailToken is not a function
+    at sendVerificationEmail (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:15:18)
+    at Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-13 15:11:01 [[31merror[39m] : Error: Email already exists
+    at Object.createUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\user\user.service.js:20:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:29:16)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-13 15:11:21 [[31merror[39m] : ReferenceError: resetUrl is not defined
+    at sendVerificationEmail (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:23:47)
+    at Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:34:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-13 15:13:02 [[31merror[39m] : Error: Email already exists
+    at Object.createUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\user\user.service.js:20:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Object.registerUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:29:16)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:9:18
+2026-08-13 15:14:35 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:59:11)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 15:14:56 [[31merror[39m] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:47:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 15:18:36 [[31merror[39m] : Error: Invalid input: expected string, received undefined
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\middlewares\validate.js:26:11
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:295:15
+    at processParams (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:582:12)
+    at next (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\router\index.js:186:3)
+2026-08-13 15:19:58 [[31merror[39m] : Error: Invalid refresh token
+    at Object.refreshAuth (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:85:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:66:18
+2026-08-13 15:43:25 [error] : Database Failed
+2026-08-13 15:45:33 [error] : Database Failed
+2026-08-13 15:46:24 [error] : Database Failed
+2026-08-13 15:47:17 [error] : Database Failed
+2026-08-13 15:54:38 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 15:58:39 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 15:59:50 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 16:01:31 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 16:03:09 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 18:40:04 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 18:40:55 [[31merror[39m] : Error: read ECONNRESET
+    at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20)
+2026-08-13 18:41:06 [[31merror[39m] : [1m[4m[31mError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/[39m[24m[22m
+2026-08-13 18:44:03 [error] : MongooseError: Operation `users.findOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:142:25)
+    at listOnTimeout (node:internal/timers:614:17)
+    at processTimers (node:internal/timers:549:7)
+2026-08-13 18:54:33 [error] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:47:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 18:55:10 [error] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:47:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:27:28 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:31:38 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:31:53 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:32:07 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:32:19 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:32:33 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:32:46 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:33:03 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:33:55 [error] : Error: Incorrect email or password
+    at Object.loginUser (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:47:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:36:20 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:36:45 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:40:17 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 19:45:08 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 22:45:01 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
+2026-08-13 22:52:56 [error] : Error: Illegal arguments: string, undefined
+    at _async (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\node_modules\bcryptjs\umd\index.js:334:16)
+    at Object.compare [as loginUser] (C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.service.js:53:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at C:\Users\SMRC\Desktop\All Folders\my Next-to-Shop\Back-end\modules\auth\auth.controller.js:28:18
