@@ -36,6 +36,9 @@ The goal of this boilerplate is to avoid repeating the same backend setup for ev
 - [Using the Boilerplate in Another Project](#using-the-boilerplate-in-another-project)
 - [Development Workflow](#development-workflow)
 - [Production Considerations](#production-considerations)
+- [Development Workflow](#development-workflow)
+- [Production Considerations](#production-considerations)
+- [Development Philosophy & AI-Assisted Development](#development-philosophy--ai-assisted-development)
 - [License](#license)
 
 ---
