@@ -1214,6 +1214,168 @@ The current version provides the core backend foundation required to start build
 Future projects can extend the boilerplate by adding new business modules without changing the existing authentication, security, testing, documentation, and infrastructure foundation.
 
 ---
+---
+
+## Development Philosophy & AI-Assisted Development
+
+This boilerplate was developed with the goal of building a backend foundation that is not only functional, but also understandable, reusable, maintainable, and extensible.
+
+During the development process, AI was used as a development assistant rather than as a replacement for engineering decisions.
+
+AI assistance was mainly used for:
+
+- Exploring implementation approaches
+- Reviewing code structure
+- Identifying potential edge cases
+- Debugging errors and unexpected behavior
+- Comparing different implementation patterns
+- Improving documentation
+- Reviewing API design
+- Generating ideas for testing scenarios
+- Explaining unfamiliar concepts during development
+
+The important part of the process was not simply generating code, but understanding, reviewing, modifying, testing, and integrating the generated suggestions into the actual architecture of the project.
+
+### My Role
+
+The architecture, technology choices, implementation decisions, integration, testing, debugging, and final code review were handled as part of the development process.
+
+I worked through the backend layer by layer, including:
+
+- Application configuration
+- Database connection
+- Mongoose models
+- Authentication
+- JWT access tokens
+- Refresh tokens
+- Password hashing
+- Authorization and permissions
+- Request validation
+- Controllers
+- Services
+- Routes
+- Error handling
+- Security middleware
+- Rate limiting
+- Logging
+- Email configuration
+- Swagger documentation
+- Automated testing
+- Docker
+- Docker Compose
+- Environment configuration
+- Git and GitHub workflow
+
+When AI suggested an implementation, it was treated as a starting point that needed to be understood and verified rather than blindly copied.
+
+This distinction is important because the purpose of this project is not to demonstrate the ability to generate code, but the ability to understand a backend system and make engineering decisions around it.
+
+### Why AI Was Used
+
+Modern software development increasingly involves working with AI-assisted tools.
+
+Instead of treating AI as something that writes the entire application automatically, I used it similarly to an additional development resource.
+
+For example, when encountering an error, the process was generally:
+
+Problem
+   |
+   v
+Understand the error
+   |
+   v
+Investigate possible causes
+   |
+   v
+Use AI to explore solutions
+   |
+   v
+Evaluate the suggested solutions
+   |
+   v
+Implement the appropriate solution
+   |
+   v
+Run tests
+   |
+   v
+Verify the result
+
+
+This workflow helped speed up development while keeping the engineering decisions under human control.
+
+### What This Project Represents
+
+This project represents a practical approach to backend development where tools, frameworks, documentation, testing, and AI-assisted development are combined to build a reusable engineering foundation.
+
+The main objective was to understand why each layer exists and how the layers communicate with each other.
+
+For example, authentication is not treated simply as "adding JWT".
+
+It involves understanding:
+
+Request
+   |
+   v
+Route
+   |
+   v
+Validation
+   |
+   v
+Authentication
+   |
+   v
+Authorization
+   |
+   v
+Controller
+   |
+   v
+Service
+   |
+   v
+Database
+
+The same principle was applied to the rest of the application.
+
+### AI as a Tool, Not an Abstraction Layer
+
+One of the main principles followed during development was:
+
+> AI should accelerate understanding and implementation, not replace understanding.
+
+A generated solution is only useful when the developer can explain:
+
+* Why it exists
+* What problem it solves
+* Why it was implemented this way
+* What alternatives exist
+* What its limitations are
+* How it behaves when something goes wrong
+
+This is especially important in backend development because small architectural decisions can affect authentication, security, scalability, testing, and maintainability.
+
+### Final Perspective
+
+The use of AI in this project reflects how I currently approach software development:
+
+Human Engineering Decisions
+            +
+Technical Understanding
+            +
+AI-Assisted Problem Solving
+            +
+Testing and Verification
+            =
+More Efficient Development
+
+
+AI helped reduce the time required to research, debug, document, and explore solutions.
+
+The final responsibility, however, remained with the developer to understand the system, evaluate the suggestions, make the appropriate decisions, test the implementation, and maintain the codebase.
+
+This approach allowed the project to be developed faster while still focusing on the underlying engineering principles rather than treating AI-generated code as a black box.
 
 ## License
 
