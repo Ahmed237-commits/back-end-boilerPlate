@@ -1,7 +1,7 @@
 const winston = require("winston");
 const config = require("./config");
 
-// Handle Error Objects .
+// Handle Error Objects.
 const enumerateErrorFormat = winston.format((info) => {
   if (info instanceof Error) {
     Object.assign(info, {
@@ -13,9 +13,34 @@ const enumerateErrorFormat = winston.format((info) => {
 });
 
 // Create Logger.
+const transports = [
+  // Add errors to the console.
+  new winston.transports.Console({
+    stderrLevels: ["error"],
+  }),
+];
+
+// File logging only in development.
+if (config.app.env === "development") {
+  // Add errors to error.log.
+  transports.push(
+    new winston.transports.File({
+      filename: "logs/error.log",
+      level: "error",
+    })
+  );
+
+  // Add everything to combined.log.
+  transports.push(
+    new winston.transports.File({
+      filename: "logs/combined.log",
+    })
+  );
+}
+
 const logger = winston.createLogger({
- // Add debug Into development Just.
-    level: config.app.env === "development" ? "debug" : "info",
+  // Debug only in development.
+  level: config.app.env === "development" ? "debug" : "info",
 
   format: winston.format.combine(
     enumerateErrorFormat(),
@@ -27,7 +52,8 @@ const logger = winston.createLogger({
     config.app.env === "development"
       ? winston.format.colorize()
       : winston.format.uncolorize(),
-// To Make The Dynamic Names More Easy.
+
+    // To make dynamic names easier.
     winston.format.splat(),
 
     winston.format.printf(
@@ -36,21 +62,7 @@ const logger = winston.createLogger({
     )
   ),
 
-  transports: [
-  // Add The Errors To the Console.
-    new winston.transports.Console({
-      stderrLevels: ["error"],
-    }),
-// And To The error.log.
-    new winston.transports.File({
-      filename: "logs/error.log",
-      level: "error",
-    }),
-// Add Every Thing Into combined.log
-    new winston.transports.File({
-      filename: "logs/combined.log",
-    }),
-  ],
+  transports,
 });
 
 module.exports = logger;
